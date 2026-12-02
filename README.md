@@ -23,7 +23,7 @@ Tiện ích **chỉ đọc file `cswap` đã ghi sẵn** (`~/.local/share/claude
 ## Cài
 
 ```bash
-git clone https://github.com/<user>/cswap-indicator.git
+git clone https://github.com/ngvanan05/cswap-indicator.git
 cd cswap-indicator
 ./install.sh
 ```
