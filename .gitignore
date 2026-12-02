@@ -1,0 +1,5 @@
+impl-*.js
+!impl-1.js
+old/
+*.bak
+*.prev*

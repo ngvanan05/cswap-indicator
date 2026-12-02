@@ -1,0 +1,7 @@
+{
+  "uuid": "cswap-indicator@local",
+  "name": "cswap Indicator",
+  "description": "Shows the active claude-swap account's usage in the top bar and lets you switch accounts.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": ""
+}

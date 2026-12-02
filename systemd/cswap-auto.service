@@ -1,0 +1,11 @@
+[Unit]
+Description=claude-swap automatic account switcher
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/cswap auto --threshold 85
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
